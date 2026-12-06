@@ -1,0 +1,11 @@
+{
+  "version": "0.0.7",
+  "build": 3,
+  "notes": "MiceLink 0.0.7 build 3：AI 光标支持物理第二显示器；新增自动更新、远端崩溃上报与免密钥 AI 对话；Windows 安装包与便携包已签名。",
+  "url": "https://github.com/su-jiner/miceslink-releases/releases/download/v0.0.7/MiceLink_0.0.7_x64-setup.exe",
+  "sha256": "204A6966CDF5450846375D7C208EECC48F2B02ADA657B8435C83EC2F849B163A",
+  "size": 595217768,
+  "publishedAt": "2026-12-06T11:26:00+08:00",
+  "mandatory": false,
+  "channel": "stable"
+}
